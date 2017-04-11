@@ -1,1 +1,1 @@
-Welcome to the us-indexer wiki!
+Welcome to the us-indexer wiki.
