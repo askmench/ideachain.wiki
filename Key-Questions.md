@@ -5,8 +5,8 @@ Reach Your Desires. Effectively.
 Maybe instead of “Pattern” we use the term “Knowledge Sphere” or something... 
 Knowledge Sphere is our collective knowledge (books, articles, videos, podcasts, etc…) that is centrally stored on US. it’s purpose is to map best-practices to common human desires to help US achieve them faster.
 
-**What is the business model? (monthly/year recurring, Netflix-like?) **
-You can find the complete business model canvas here.
+**What is the business model?**
+You can find the complete business model canvas [Here](https://trello.com/b/O5fgYONc/us-business-model-canvas).
 
 **How is this different than learning Googling stuff or taking online courses?**
 You simply “follow” your desire/goal, and the app starts sharing media content on the best-practices that would most effectively help you achieve those desires.
